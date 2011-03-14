@@ -1,8 +1,0 @@
-Welcome to the newlisp-files wiki!
-
-* FIXME:
-<pre>(shell-command-to-string
-  (format "%s -n -e \"(map name (symbols MAIN))\"" *newlisp-command*))
-=> "zsh:1: command not found: newlisp\n"</pre>
-
-** バイトコンパイル、または実行の前には必ずnewlispバイナリのあるディレクトリにPATHを通しておくこと。
