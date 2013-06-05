@@ -1,9 +1,30 @@
-Welcome to the newlisp-files wiki!
+Welcome to the newlisp-mode wiki!
 
-## FIXME
+Usage
+=====
 
-    (shell-command-to-string
-      (format "%s -n -e \"(map name (symbols MAIN))\"" *newlisp-command*))
-    ;=> "zsh:1: command not found: newlisp\n"
+- `M-:`: Evaluate expression from minibuffer
+- `M-C-x`: Evaluate top-level from point
+- `C-xC-e`: Evaluate expression before point
+- `C-cC-r`: Evaluate region
+- `C-cC-l`: Load file
+- `C-cC-z`: Show REPL
+- `M-TAB`: Compete symbol
+- `<F5>`: Run script
+- `C-c<F4>`: Kill process
 
-* バイトコンパイル、または実行の前には必ずnewlispバイナリのあるディレクトリにPATHを通しておくこと。
+
+Note
+----
+
+Before, this repository name was "newlisp-files".
+Those files are available here:
+
+- **newlisp_manual.txt**
+  moved to http://dl.dropbox.com/u/78796224/newlisp/newlisp_manual.txt
+
+- **init.lsp**
+  moved to https://github.com/kosh04/newlisp.snippet
+
+- **Swank server for newLISP** 
+  moved to https://github.com/kosh04/swank-newlisp
