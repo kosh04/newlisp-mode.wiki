@@ -3,7 +3,7 @@ Welcome to the newlisp-mode wiki!
 Usage
 =====
 
-- `M-:`: Evaluate expression from minibuffer
+- `C-c M-:`: Evaluate expression from minibuffer
 - `M-C-x`: Evaluate top-level from point
 - `C-x C-e`: Evaluate expression before point
 - `C-c C-b`: Evaluate whole buffer
